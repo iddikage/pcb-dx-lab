@@ -1,0 +1,38 @@
+{
+  "seed": 1234,
+  "train_lots": 54,
+  "calibration_lots": 18,
+  "test_lots": 18,
+  "test_photos": 270,
+  "photo_accuracy": 0.5074074074074074,
+  "majority_class_accuracy": 0.2777777777777778,
+  "confusion_matrix": [
+    [
+      50,
+      13,
+      27
+    ],
+    [
+      32,
+      40,
+      33
+    ],
+    [
+      3,
+      25,
+      47
+    ]
+  ],
+  "auto_coverage": 0.2222222222222222,
+  "test_bags": 90,
+  "bag_accuracy": 0.6111111111111112,
+  "bag_majority_baseline": 0.2777777777777778,
+  "bag_above_threshold_fraction": 0.3333333333333333,
+  "bag_above_threshold_accuracy": 0.7666666666666667,
+  "accepted_accuracy": 0.5666666666666667,
+  "grade_median_mae_ppm": 29.93031452007483,
+  "image_model_mae_ppm": 23.55490631941571,
+  "interval_radius_ppm": 55.44022885440499,
+  "test_interval_coverage": 0.8888888888888888,
+  "note": "All outcomes are from fictional data, not industrial validation."
+}
